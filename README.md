@@ -2,29 +2,28 @@
 
 This folder contains the following files:
 
-> **Note:** Before running each Python file, you may need to modify the constants in the file.
+> **Note:** Before running each Python file, you may need to modify the constants and solve imports
 
 ---
 
 ### 1. `api_example.py`
-The API examples of `manga109api`.
+The official API examples of `manga109api`.
 
 ### 2. `check_cuda.py`
 Simple code to help you check CUDA status.
 
 ### 3. `create_mask.py`
 Creates masks on the Manga109 dataset using `manga109api`.  
-You may need to create your own masking code, if you are training on another dataset.
+If you are training on another dataset, you may need to create your own masking code.
 
 ### 4. `split_data.py`
 Splits the dataset and masks into train, validation, and test sets.
 
 ### 5. `resize.py`
 Resizes each image of the dataset and mask to a given square size.  
-This helps to prepare images for input to U-Net.
 
 ### 6. `unet_train_final.py`
-A complete CNN U-Net implementation, with training scripts and adjustable training settings.
+A CNN U-Net implementation, with training scripts and adjustable training settings.
 
 ### 7. `inference.py`
 Makes predictions by inputting an image into a trained model from `unet_train_final.py`.

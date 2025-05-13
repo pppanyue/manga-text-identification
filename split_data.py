@@ -36,7 +36,8 @@ import random
 
 # MODIFY these directories
 IMAGE_ROOT_DIR = "Manga109_released_2023_12_07/images"
-MASK_ROOT_DIR = "masks"
+MASK_ROOT_DIR = "masks/text"
+# MASK_ROOT_DIR = "masks/onomatopoeia"
 OUTPUT_SPLIT_DIR = "dataset_splited"
 
 # Ratios

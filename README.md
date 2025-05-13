@@ -2,7 +2,7 @@
 
 This folder contains the following files:
 
-> **Note:** Before running each Python file, you may need to modify the constants and solve imports
+> **Note:** Before running each Python file, you may need to modify the constants in the file.
 
 ---
 
@@ -28,8 +28,12 @@ A CNN U-Net implementation, with training scripts and adjustable training settin
 ### 7. `inference.py`
 Makes predictions by inputting an image into a trained model from `unet_train_final.py`.
 
-### 8. `unet_manga_best.pth`
+### 8. `unet_manga_text_best.pth`
 Trained model that identifies text in manga.  
+This is an output from training with `unet_train_final.py`.
+
+### 9. `unet_manga_onomatopoeia_best.pth`
+Trained model that identifies onomatopoeia in manga.  
 This is an output from training with `unet_train_final.py`.
 
 ---

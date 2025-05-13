@@ -13,9 +13,11 @@ from tqdm import tqdm
 SPILT_DATASET_DIR = "dataset_splited"
 
 # modify to change the proportion of the datasets is used
-DATASET_PROPORTION = 0.5
+DATASET_PROPORTION = 1
 
 OUTPUT_LOG_FILE = "training.log"
+
+MODEL_NAME = "unet_manga_text_best.pth"
 
 
 class ImageDataset(Dataset):
@@ -227,7 +229,7 @@ if __name__ == "__main__":
     val_mask_dir = os.path.join(SPILT_DATASET_DIR, "val/masks")
 
     # hyperparameters (training parameters)
-    epochs = 15
+    epochs = 25
     batch_size = 2
     lr = 1e-4
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -284,7 +286,7 @@ if __name__ == "__main__":
         # save the best model if the model from current epoch is better
         if val_loss < best_val_loss:
             best_val_loss = val_loss
-            torch.save(model.state_dict(), "unet_manga_best.pth")
+            torch.save(model.state_dict(), MODEL_NAME)
             print("Save best model")
 
 
